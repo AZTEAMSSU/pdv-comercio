@@ -1,11 +1,2 @@
-===== Erro #1 | 2026-12-29 21:12:16 | ocorrências: 1 | origem: web | versão: 1.3.1 | terminal: TESTE | ip: 127.0.0.1 =====
-Mensagem: Teste automático de sincronização de erros (pode apagar)
-Contexto: Teste de integração
-Navegador/App: node
-Primeira ocorrência: 2026-12-29 21:12:16 | Última: 2026-12-29 21:12:16
-Stack:
-Error: Teste automático de sincronização de erros (pode apagar)
-    at teste.js:1:1
-
 # Log de erros enviados pelos clientes
 # Os relatórios mais recentes ficam no topo.
